@@ -2,3 +2,7 @@
   - Two
 - Python Shpinx
 - Git Commands
+- Lectures
+  - [NER](L-_-Named-Entity-Recognition)
+  - Parsing
+    - https://www.baeldung.com/cs/constituency-vs-dependency-parsing
